@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Gear - Material Export</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Silent Gear - Material Export</h1>
+            <p class="subtitle">Browse and sort material data</p>
+        </header>
+        
+        <nav class="page-nav">
+            <button class="nav-btn active" data-page="full-table">Full Table</button>
+            <button class="nav-btn" data-page="type-filter">List by Type</button>
+        </nav>
+        
+        <!-- Full Table View -->
+        <div id="fullTableView" class="page-view active">
+            <div class="table-container">
+                <table id="materialTable">
+                    <thead id="tableHead">
+                        <!-- Headers will be dynamically generated -->
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- Rows will be dynamically generated -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="info">
+                <p id="recordCount">Loading data...</p>
+            </div>
+        </div>
+        
+        <!-- Type Filter View -->
+        <div id="typeFilterView" class="page-view">
+            <div class="filter-controls">
+                <label for="typeSelect">Select Type:</label>
+                <select id="typeSelect">
+                    <option value="">-- Select a type --</option>
+                    <!-- Options will be populated dynamically -->
+                </select>
+            </div>
+            
+            <div class="table-container">
+                <table id="typeTable">
+                    <thead id="typeTableHead">
+                        <!-- Headers will be dynamically generated -->
+                    </thead>
+                    <tbody id="typeTableBody">
+                        <!-- Rows will be dynamically generated -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="info">
+                <p id="typeRecordCount">Select a type to view materials</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
